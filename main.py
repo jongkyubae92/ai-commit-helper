@@ -2,6 +2,9 @@
 
 사용법: python main.py commit | python main.py pr
 API 키는 환경변수 AI_API_KEY 에서만 읽는다.
+
+Git 수집과 AI API 호출은 서로 모르게 분리했다. AI 서비스가 바뀌어도 Git 코드는
+고칠 필요가 없고, 오류의 원인을 찾거나 API 호출 없이 테스트하기도 쉽다.
 """
 
 import argparse
